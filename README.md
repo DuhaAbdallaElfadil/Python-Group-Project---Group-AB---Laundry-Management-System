@@ -1,0 +1,13 @@
+# About
+Project Title:
+FreshWash Laundry
+
+Course: 
+  Introduction to Python
+
+Team:
+  AVY TIOKO LOSIRE 
+  BISMA WAQAS 
+  CHAILANDE LAURA MABOULOU NZOUSSI 
+  DAKSHIN ADITHIYA RAJARAJAN 
+  DUHA ABDALLA ELFADIL AHMED 
